@@ -44,3 +44,5 @@ next-env.d.ts
 # Share configuration defaults; never commit actual environment files.
 /shots/
 /.taste-skill/
+
+AI development backend - notes.txt
