@@ -2,7 +2,7 @@
 
 You describe a Python program, and a team of AI agents plans it, writes it and reviews it. You can watch progress live, read the files, request revisions and download the result as a `.zip`.
 
-![Demo Of the site through Picture]("C:\Users\AR2506\Downloads\Demo-pic-of-site.png")
+![Demo Picture]("https://github.com/amnarashid14/Agent-Development-Team---LangGraph-/blob/main/image/Demo-pic-of-site.png")
 
 ## Live Links
 
